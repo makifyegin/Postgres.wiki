@@ -8,3 +8,12 @@ Use the .sh file.
 #### Give Permission to change files.
 
 `chmod +x <filename>`
+
+#### Add a shebang which helps to works our code inside the file.
+
+`#!/bin/bash`
+
+#### See inside the file.
+`car <filename>`
+
+#### 
