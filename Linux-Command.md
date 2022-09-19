@@ -14,6 +14,8 @@ Use the .sh file.
 `#!/bin/bash`
 
 #### See inside the file.
-`car <filename>`
+`cat <filename>`
 
-#### 
+#### How can I implement any code
+` declare -p <code>`
+
