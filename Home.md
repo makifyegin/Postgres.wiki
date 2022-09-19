@@ -46,6 +46,11 @@
 
 `INSERT INTO <table_name>(column_name) VALUES(<value_of_row>);`
 
+#### INSERT (UPDATE 2 rows) INSIDE THE TABLE
+
+`INSERT INTO <table_name>(<column_name_1>, <column_name_2>) VALUES(<value_1>, <value_2>);`
+
+
 
 #### SELECT THE DATA
 
