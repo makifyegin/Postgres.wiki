@@ -6,7 +6,7 @@
 
 
 #### Login
-
+`PSQL=“psql -X —-username=<username> —dbname=<dbname> —no-align —-tuples-only -c”`
 `psql --username=<username> --dbname=<dbname>`
 
 #### Wiev the existing database
