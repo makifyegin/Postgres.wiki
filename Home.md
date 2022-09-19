@@ -31,7 +31,18 @@
 
 #### ADD COLUMN
 
-`ALTER TABLE <tablename> ADD COLUMN <columnname> <columtype>`
+`ALTER TABLE <tablename> ADD COLUMN <columnname> <colum_type>;`
+
+
+#### ADD FOREIGN KEY existing column
+
+`ALTER TABLE <table_name> ADD FOREIGN KEY(<column_name>) REFERENCES <reference_table_name>(<reference_column_name>);`
+
+#### ADD COMPOSITE PRIMARY KEY for existing 2 columns.
+
+`ALTER TABLE <table_name> ADD PRIMARY KEY(<column_name>, <column_name>);`
+
+
 
 
 
