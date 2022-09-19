@@ -42,7 +42,7 @@
 
 `ALTER TABLE <table_name> ADD PRIMARY KEY(<column_name>, <column_name>);`
 
-#### ADD ROW INSIDE THE TABLE
+#### INSERT (ADD ROW) INSIDE THE TABLE
 
 `INSERT INTO <table_name>(column_name) VALUES(<value_of_row>);`
 
