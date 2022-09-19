@@ -57,6 +57,11 @@
 `SELECT <colum_name> or * FROM <table_name> WHERE <conditions>;`
 
 
+#### DELETE TABLE TRUNCATE
+If you have any foreign key in your table. You need to delete with other relatives table.
+`TRUNCATE <table_name>;`
+`TRUNCATE <table_name>, <table1_name>;`
+
 
 
 
