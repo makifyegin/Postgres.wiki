@@ -59,9 +59,10 @@
 
 #### DELETE TABLE TRUNCATE
 If you have any foreign key in your table. You need to delete with other relatives table.
+
 `TRUNCATE <table_name>;`
 `TRUNCATE <table_name>, <table1_name>;`
-
+`echo $($PSQL "TRUNCATE <table1_name>, <table2_name>, <table3_name>");`
 
 
 
